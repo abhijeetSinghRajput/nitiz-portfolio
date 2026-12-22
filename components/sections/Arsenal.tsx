@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import { SKILL_GENRES, TOP10 } from '@/lib/data';
+import { SKILL_GENRES, TOP10, logoFor } from '@/lib/data';
 import { pad2, useScrollProgress } from '@/lib/useScroll';
 
 /** Skills as a 3D drum of blades that turns with your scroll. */
@@ -40,6 +40,7 @@ export default function Arsenal() {
             {TOP10.slice(0, 5).map((t, i) => (
               <li key={t.name}>
                 <i>{pad2(i + 1)}</i>
+                {logoFor(t.name) && <img className="tool-logo" src={logoFor(t.name)} alt="" />}
                 {t.name}
                 <em>{t.genre}</em>
               </li>
@@ -55,7 +56,10 @@ export default function Arsenal() {
                 <h3>{g.name}</h3>
                 <ul>
                   {g.items.map((it) => (
-                    <li key={it}>{it}</li>
+                    <li key={it} className={logoFor(it) ? 'has-logo' : undefined}>
+                      {logoFor(it) && <img className="tool-logo" src={logoFor(it)} alt="" />}
+                      {it}
+                    </li>
                   ))}
                 </ul>
                 <i className="ap-edge" />

@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
-import { PROFILE, SKILL_GENRES, STATS } from '@/lib/data';
+import { PROFILE, SKILL_GENRES, STATS, logoFor } from '@/lib/data';
 import { live, seg } from '@/lib/store';
 
 /** The gap the character leaps through on his way down. */
@@ -42,7 +42,7 @@ function useLive() {
 const step = (p: number, a: number) => ({ opacity: seg(p, a, a + 0.08), transform: `translateY(${(1 - seg(p, a, a + 0.08)) * 30}px)` });
 
 const STORY =
-  'I copy a stack once and master it forever. I build scalable full-stack products with React, Node.js and modern backends — clean APIs, sharp system design, and code that ships. Department topper in Data Science, top 100 at Myntra HackerRamp, and 1,250+ problems solved across platforms.';
+  'I’m a Graphic Designer with 3 years of experience and 20+ clients worldwide. I design social media posts, print material, thumbnails and logos with Illustrator, Photoshop, CorelDraw and Canva. Now designing at SRM Institute of Science and Technology. Real problems, real solutions.';
 
 /** Ring dial for a stat — fills as you scroll. */
 function Dial({ value, suffix, label, k }: { value: number; suffix: string; label: string; k: number }) {
@@ -60,7 +60,10 @@ function Dial({ value, suffix, label, k }: { value: number; suffix: string; labe
         {Math.round(value * k)}
         <i>{suffix}</i>
       </b>
-      <span>{label}</span>
+      <span>
+        {logoFor(label) && <img className="tool-logo" src={logoFor(label)} alt="" />}
+        {label}
+      </span>
     </div>
   );
 }
@@ -78,7 +81,7 @@ export default function About() {
             <i /> CHAPTER II · ORIGIN
           </div>
           <h2 className="ab-title" style={step(p, 0.06)}>
-            The developer
+            The designer
             <br />
             <span>behind the mask.</span>
           </h2>
@@ -86,7 +89,7 @@ export default function About() {
             {words.map((w, i) => {
               const lit = seg(inkP * words.length, i - 1, i + 1);
               return (
-                <span key={i} style={{ opacity: 0.16 + lit * 0.84, color: lit > 0.9 && /topper|HackerRamp|1,250\+|forever\./.test(w) ? 'var(--red)' : undefined }}>
+                <span key={i} style={{ opacity: 0.16 + lit * 0.84, color: lit > 0.9 && /^3$|20\+|SRM|solutions\./.test(w) ? 'var(--red)' : undefined }}>
                   {w}{' '}
                 </span>
               );

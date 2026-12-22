@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
-import { PROFILE, SUBTITLES } from '@/lib/data';
+import { PROFILE, SUBTITLES, TOOL_LOGOS } from '@/lib/data';
 import { live } from '@/lib/store';
 import { playTo, scrollToId } from '@/components/ui/SmoothScroll';
 
@@ -54,16 +54,21 @@ export default function Billboard({ ready }: { ready: boolean }) {
         <AnimatePresence>
           {ready && intro && (
             <motion.div className="hero-intro" key="intro" exit={{ opacity: 0, x: -40, filter: 'blur(6px)', transition: { duration: 0.45 } }}>
-              <motion.p className="hi-credit" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2, duration: 1 }}>
-                <i /> {PROFILE.realName} presents
-              </motion.p>
               <h1 className="hi-title">
                 <Words text={PROFILE.title} delay={0.3} className="t1" />
                 <Words text={PROFILE.subtitle} delay={0.65} className="t2" />
               </h1>
-              <motion.p className="hi-role" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.9, ease: EASE }}>
-                {PROFILE.role} <span>·</span> React <span>·</span> Node <span>·</span> System Design
-              </motion.p>
+              <motion.div className="hi-role" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.9, ease: EASE }}>
+                <p className="hi-role-name">{PROFILE.role}</p>
+                <ul className="hi-tools" aria-label="Tools">
+                  {Object.entries(TOOL_LOGOS).map(([name, src]) => (
+                    <li key={name} className="hi-chip">
+                      <img className="tool-logo" src={src} alt="" />
+                      {name}
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
               <motion.p className="hi-log" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.25, duration: 0.9, ease: EASE }}>
                 Everyone wanted to know what was under the mask. Scroll, and the scene plays frame by frame. Stop, and time stops with you.
               </motion.p>

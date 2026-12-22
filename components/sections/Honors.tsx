@@ -28,7 +28,7 @@ export default function Honors() {
     return () => cancelAnimationFrame(raf);
   }, []);
 
-  const certs = [...CERTS, ...CERTS];
+  const certs = Array.from({ length: Math.max(2, Math.ceil(8 / CERTS.length) * 2) }, () => CERTS).flat();
   return (
     <section className="honors" id="honors">
       <header className="sec-head center">

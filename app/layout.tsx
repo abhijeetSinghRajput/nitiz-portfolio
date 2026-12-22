@@ -9,7 +9,7 @@ import '@fontsource/jetbrains-mono/400.css';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Lohitha Damisetti · Unmasked · Full Stack Developer',
+  title: 'Nitiz Sharma · Graphic Designer',
   description: "Everyone wanted to know what's under the mask. Scroll to play the episode.",
   openGraph: {
     title: 'Kakashi: Unmasked',

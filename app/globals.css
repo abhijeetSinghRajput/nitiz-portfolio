@@ -92,7 +92,7 @@ html:not(.has-cursor) .cur-dot, html:not(.has-cursor) .cur-ring { display: none;
 .nav-chapters button.on i { color: rgba(255, 255, 255, 0.7); }
 .nav-cta { font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; padding: 10px 16px; border: 1px solid rgba(229, 9, 20, 0.6); transition: background 0.3s; }
 .nav-cta:hover { background: var(--red); }
-@media (max-width: 1100px) { .nav-chapters button span { display: none; } .nav-chapters button { padding: 7px 9px; } }
+@media (max-width: 1100px) { .nav-chapters button { padding: 7px 9px; font-size: 11px; } }
 @media (max-width: 820px) { .nav-chapters { display: none; } .nav-cta { margin-left: auto; } .nm-txt small { display: none; } }
 
 /* ===== cinematic layers ===== */
@@ -360,3 +360,18 @@ html:not(.has-cursor) .cur-dot, html:not(.has-cursor) .cur-ring { display: none;
   .story { top: auto; bottom: 9vh; transform: none; width: auto; right: var(--gx); }
   .story-text { font-size: 11vw; }
 }
+
+/* Official tool logos */
+.tool-logo { width: 18px; height: 18px; flex: none; border-radius: 4px; object-fit: contain; vertical-align: -4px; }
+.tool-logo { display: inline-block; }
+.hi-role-name { margin-bottom: 14px; }
+.hi-tools { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; max-width: 520px; }
+.hi-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 7px; border-radius: 8px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); font-family: var(--body); font-size: 13px; font-weight: 600; letter-spacing: 0.02em; text-transform: none; color: #f2f2f2; white-space: nowrap; backdrop-filter: blur(6px); transition: border-color 0.25s, background 0.25s; }
+.hi-chip:hover { border-color: rgba(229, 9, 20, 0.6); background: rgba(229, 9, 20, 0.1); }
+.hi-chip .tool-logo { width: 20px; height: 20px; }
+.dial span { display: flex; align-items: center; justify-content: center; gap: 7px; }
+.dial span .tool-logo { width: 20px; height: 20px; }
+.ars-top li { align-items: center; }
+.ars-top li .tool-logo { width: 20px; height: 20px; margin-right: -4px; }
+.ars-panel li.has-logo::before { display: none; }
+.ars-panel li .tool-logo { width: 22px; height: 22px; }

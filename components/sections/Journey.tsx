@@ -38,10 +38,10 @@ export default function Journey() {
               <br />
               <span>Journey</span>
             </h2>
-            <p>Three arcs. One path. Scroll sideways through time →</p>
+            <p>Five arcs. One path. Scroll sideways through time →</p>
           </div>
           {items.map((it, i) => (
-            <article key={it.title} className="jr-panel">
+            <article key={it.title + it.where} className="jr-panel">
               <div className="jr-img">
                 <img src={it.still} alt="" loading="lazy" />
               </div>

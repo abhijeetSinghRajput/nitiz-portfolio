@@ -1,14 +1,14 @@
 export const PROFILE = {
   name: 'Hatake Kakashi',
-  realName: 'Lohitha Damisetti',
-  first: 'LOHITHA',
-  last: 'DAMISETTI',
-  title: 'KAKASHI',
-  subtitle: 'UNMASKED',
-  role: 'Full Stack Developer',
+  realName: 'Nitiz Sharma',
+  first: 'NITIZ',
+  last: 'SHARMA',
+  title: 'NITIZ',
+  subtitle: 'SHARMA',
+  role: 'Graphic Designer',
   summary:
-    'Motivated Full Stack Developer skilled in building scalable applications with React, Node.js and modern backend technologies. Strong in API development, system design and problem solving.',
-  email: 'damisettilohitha@gmail.com',
+    'Graphic Designer with 3 years of experience and 20+ clients worldwide. I design social media posts, print material, thumbnails and logos. I focus on solving real problems.',
+  email: 'sharmanitiz088@gmail.com',
   github: 'https://github.com/lohithadamisetti123',
   linkedin: 'https://www.linkedin.com/in/lohitha-damisetti-2bb36829a',
   resume: '/resume.pdf',
@@ -27,37 +27,42 @@ export const SUBTITLES: { from: number; to: number; text: string; sfx?: boolean 
   { from: 0.05, to: 0.22, text: 'Everyone keeps asking what’s under the mask.' },
   { from: 0.22, to: 0.38, text: 'Fine. Just this once.' },
   { from: 0.38, to: 0.55, text: 'No more missions. No more shadows.' },
-  { from: 0.55, to: 0.72, text: 'These days… I ship code.' },
-  { from: 0.72, to: 0.905, text: 'Full Stack Developer. Shall we begin?' },
+  { from: 0.55, to: 0.72, text: 'These days… I design.' },
+  { from: 0.72, to: 0.905, text: 'Graphic Designer. Shall we begin?' },
 ];
 
+// Official tool logos (public/logos). logoFor('Illustrator · 95%') -> '/logos/illustrator.svg'
+export const TOOL_LOGOS: Record<string, string> = {
+  Illustrator: '/logos/illustrator.svg',
+  Photoshop: '/logos/photoshop.svg',
+  CorelDraw: '/logos/coreldraw.svg',
+  Canva: '/logos/canva.svg',
+};
+export const logoFor = (name: string) => TOOL_LOGOS[name.split(' ')[0]];
+
 export const STATS = [
-  { value: 450, suffix: '+', label: 'LeetCode' },
-  { value: 500, suffix: '+', label: 'CodeChef' },
-  { value: 280, suffix: '+', label: 'GeeksforGeeks' },
-  { value: 20, suffix: '+', label: 'HackerRank ★' },
+  { value: 95, suffix: '%', label: 'Illustrator' },
+  { value: 85, suffix: '%', label: 'Photoshop' },
+  { value: 80, suffix: '%', label: 'CorelDraw' },
+  { value: 60, suffix: '%', label: 'Canva' },
 ];
 
 export const TOP10 = [
-  { name: 'React.js', genre: 'Frontend', hue: 195 },
-  { name: 'Node.js', genre: 'Backend', hue: 120 },
-  { name: 'System Design', genre: 'Core', hue: 0 },
-  { name: 'TypeScript', genre: 'Language', hue: 215 },
-  { name: 'MongoDB', genre: 'Database', hue: 140 },
-  { name: 'Python', genre: 'Language', hue: 48 },
-  { name: 'PostgreSQL', genre: 'Database', hue: 205 },
-  { name: 'Docker', genre: 'DevOps', hue: 200 },
-  { name: 'Express.js', genre: 'Backend', hue: 30 },
-  { name: 'Java', genre: 'Language', hue: 12 },
+  { name: 'Illustrator', genre: 'Tool', hue: 30 },
+  { name: 'Photoshop', genre: 'Tool', hue: 205 },
+  { name: 'CorelDraw', genre: 'Tool', hue: 120 },
+  { name: 'Canva', genre: 'Tool', hue: 190 },
+  { name: 'Logo Design', genre: 'Service', hue: 0 },
+  { name: 'Social Media Post', genre: 'Service', hue: 330 },
+  { name: 'Printing Design', genre: 'Service', hue: 48 },
+  { name: 'Thumbnail Design', genre: 'Service', hue: 270 },
 ];
 
 export const SKILL_GENRES = [
-  { name: 'Languages', items: ['C++', 'Java', 'Python', 'JavaScript', 'SQL'] },
-  { name: 'Frontend', items: ['React.js', 'React Native', 'HTML', 'CSS', 'Tailwind CSS'] },
-  { name: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'Spring Boot'] },
-  { name: 'Databases', items: ['MongoDB', 'PostgreSQL', 'MySQL', 'MongoDB Atlas'] },
-  { name: 'Tools', items: ['Docker', 'Git', 'Redis', 'JWT Auth', 'Postman', 'Electron.js'] },
-  { name: 'Core', items: ['DSA', 'OOP', 'System Design', 'API Design', 'AI', 'Machine Learning', 'Data Science'] },
+  { name: 'Design Tools', items: ['Illustrator · 95%', 'Photoshop · 85%', 'CorelDraw · 80%', 'Canva · 60%'] },
+  { name: 'Services', items: ['Social Media Post', 'Printing Design', 'Thumbnail Design', 'Logo Design'] },
+  { name: 'Web', items: ['Landing Page Design', 'Website Appearance'] },
+  { name: 'Marketing', items: ['Social Media', 'Marketing Design', 'Printing'] },
 ];
 
 export const EPISODES = [
@@ -106,41 +111,44 @@ export const EPISODES = [
 ];
 
 export const AWARDS = [
-  { laurel: 'OFFICIAL SELECTION', title: 'Top 100 Team', sub: 'Myntra WeForShe HackerRamp 2026' },
-  { laurel: 'WINNER', title: 'Department Topper', sub: 'Data Science Department' },
-  { laurel: 'BOX OFFICE RECORD', title: '1,250+ Problems', sub: 'LeetCode · CodeChef · GFG' },
+  { laurel: 'GLOBAL REACH', title: '20+ Clients', sub: 'Worked with clients globally' },
+  { laurel: 'EXPERIENCE', title: '3 Years', sub: 'Graphic Design' },
+  { laurel: 'CERTIFIED', title: 'Graphic & Video Editing', sub: 'Arena Animation · 2022 – 2023' },
 ];
 
 export const CERTS = [
-  { by: 'Cisco · CLA', title: 'Programming Essentials in C/C++', hue: 205 },
-  { by: 'Certiport · Pearson', title: 'HTML & CSS', hue: 20 },
-  { by: 'Cisco NetAcad', title: 'Python & Intro to Data Science', hue: 50 },
-  { by: 'Oracle', title: 'Java Foundations Associate', hue: 0 },
-  { by: 'Cisco NetAcad', title: 'JavaScript Essentials 1 & 2', hue: 45 },
-  { by: 'Google Cloud', title: 'Career Launchpad – Data Analytics', hue: 215 },
-  { by: 'MongoDB', title: 'Certified Associate Developer', hue: 140 },
-  { by: 'Microsoft', title: 'GitHub Foundations', hue: 270 },
+  { by: 'Arena Animation', title: 'Graphic & Video Editing Certificate Course', hue: 205 },
 ];
 
 export const SEASONS = [
   {
     label: 'Season 1',
-    name: 'The Junior College Arc',
-    years: '2021 – 2023',
-    episodes: [{ title: 'Intermediate (MPC)', where: 'Sri Chaitanya Junior College, Kakinada', note: 'Scored 90.60%', still: '/stills/pull.jpg' }],
+    name: 'The School Arc',
+    years: '2016',
+    episodes: [{ title: 'High School', where: 'Sophia High School, Partapur, Meerut', note: 'Completed High School in 2016.', still: '/stills/pull.jpg' }],
   },
   {
     label: 'Season 2',
-    name: 'The Academy Arc',
-    years: '2023 – 2027',
-    episodes: [{ title: 'B.Tech in Data Science', where: 'Aditya College of Engineering and Technology, Surampalem', note: 'CGPA 9.07 · Department Topper', still: '/stills/vest.jpg' }],
+    name: 'The Intermediate Arc',
+    years: '2018',
+    episodes: [{ title: 'Intermediate', where: 'Swami Vivekanand Inter College, Partapur, Meerut', note: 'Completed Intermediate in 2018.', still: '/stills/vest.jpg' }],
   },
   {
     label: 'Season 3',
     name: 'The Training Arc',
-    years: '2026',
-    episodes: [
-      { title: 'Full Stack Intern', where: 'Technical Hub Pvt Ltd · May – June 2026', note: 'Trained in full stack development with React Native and developed web and mobile applications.', still: '/stills/hand.jpg' },
-    ],
+    years: '2022 – 2023',
+    episodes: [{ title: 'Graphic & Video Editing Certificate Course', where: 'Arena Animation', note: 'Certificate course in graphic design and video editing.', still: '/stills/hand.jpg' }],
+  },
+  {
+    label: 'Season 4',
+    name: 'The Mission Arc',
+    years: '2023 – 2025',
+    episodes: [{ title: 'Graphic Designer', where: 'National Bodyline', note: 'Handled graphic design for the landing page under the company’s supervision. Designed graphics to improve marketing, website appearance and print material.', still: '/stills/calm.jpg' }],
+  },
+  {
+    label: 'Season 5',
+    name: 'The Current Arc',
+    years: '2025 – Present',
+    episodes: [{ title: 'Graphic Designer', where: 'SRM Institute of Science and Technology (Delhi-NCR Campus)', note: 'Handled graphic design for the landing page under the institute’s supervision. Designed graphics to improve social media, website appearance and print material.', still: '/stills/face.jpg' }],
   },
 ];
