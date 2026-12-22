@@ -32,7 +32,6 @@ export default function Journey() {
             <path ref={line} pathLength={1} d="M0,70 C120,40 220,85 340,60 S560,30 680,62 S880,80 1000,40" />
           </svg>
           <div className="jr-intro">
-            <p className="eyebrow">CHAPTER VI</p>
             <h2>
               The
               <br />
@@ -46,9 +45,6 @@ export default function Journey() {
                 <img src={it.still} alt="" loading="lazy" />
               </div>
               <div className="jr-text">
-                <span className="jr-arc">
-                  ARC {String(i + 1).padStart(2, '0')} · {it.season.name}
-                </span>
                 <b className="jr-year">{it.season.years}</b>
                 <h3>{it.title}</h3>
                 <p className="jr-where">{it.where}</p>

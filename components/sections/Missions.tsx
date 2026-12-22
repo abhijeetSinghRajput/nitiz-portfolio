@@ -9,7 +9,6 @@ import { pad2, useScrollProgress } from '@/lib/useScroll';
 export default function Missions() {
   const stack = useRef<HTMLDivElement>(null);
   const cards = useRef<(HTMLElement | null)[]>([]);
-  const N = EPISODES.length;
 
   useScrollProgress(
     stack,
@@ -43,7 +42,6 @@ export default function Missions() {
   return (
     <section className="missions" id="projects">
       <header className="sec-head">
-        <p className="eyebrow">CHAPTER IV</p>
         <h2>
           Missions <span>completed</span>
         </h2>
@@ -61,9 +59,6 @@ export default function Missions() {
                 <span className="ms-stamp">{e.rank}</span>
               </div>
               <div className="ms-body">
-                <p className="ms-file">
-                  DOSSIER {pad2(i + 1)} / {pad2(N)} <i /> {e.genres.join(' · ')}
-                </p>
                 <h3>{e.name}</h3>
                 <p className="ms-tag">“{e.tagline}”</p>
                 <p className="ms-desc">{e.desc}</p>

@@ -32,7 +32,6 @@ export default function Honors() {
   return (
     <section className="honors" id="honors">
       <header className="sec-head center">
-        <p className="eyebrow">CHAPTER V</p>
         <h2>
           Seals of <span>honor</span>
         </h2>

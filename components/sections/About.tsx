@@ -10,9 +10,6 @@ export function Flight() {
   return (
     <section className="flight" id="flight" aria-hidden>
       <div className="flight-card">
-        <motion.span initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ amount: 0.6 }} transition={{ duration: 0.6 }}>
-          CHAPTER II
-        </motion.span>
         <motion.b initial={{ opacity: 0, letterSpacing: '0.5em', filter: 'blur(10px)' }} whileInView={{ opacity: 1, letterSpacing: '0.04em', filter: 'blur(0px)' }} viewport={{ amount: 0.6 }} transition={{ duration: 1.2 }}>
           ORIGIN
         </motion.b>
@@ -77,9 +74,6 @@ export default function About() {
       <div className="about-sticky">
         <div className="about-glow" />
         <div className="about-panel">
-          <div className="ab-kicker" style={step(p, 0.02)}>
-            <i /> CHAPTER II · ORIGIN
-          </div>
           <h2 className="ab-title" style={step(p, 0.06)}>
             The designer
             <br />

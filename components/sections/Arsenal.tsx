@@ -23,7 +23,6 @@ export default function Arsenal() {
     <section className="arsenal" id="skills" ref={sec}>
       <div className="ars-sticky">
         <div className="ars-head">
-          <p className="eyebrow">CHAPTER III</p>
           <h2>
             The
             <br />

@@ -110,9 +110,6 @@ export default function Billboard({ ready }: { ready: boolean }) {
           <AnimatePresence mode="wait">
             {sub && !intro && !end && (
               <motion.div key={sub.text} className="story-line" initial="h" animate="s" exit="x">
-                <motion.span className="story-no" variants={{ h: { opacity: 0, x: -20 }, s: { opacity: 1, x: 0 }, x: { opacity: 0 } }} transition={{ duration: 0.5 }}>
-                  {String(lines.indexOf(sub) + 1).padStart(2, '0')} <i /> {String(lines.length).padStart(2, '0')}
-                </motion.span>
                 <p className="story-text">
                   {sub.text.split(' ').map((w, i) => (
                     <span className="sw" key={i}>
@@ -138,9 +135,6 @@ export default function Billboard({ ready }: { ready: boolean }) {
         <AnimatePresence>
           {end && (
             <motion.div className="hero-end" key="end" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0.3 } }}>
-              <motion.p className="he-kicker" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1, duration: 0.8, ease: EASE }}>
-                CHAPTER I — UNMASKED
-              </motion.p>
               <h2 className="he-name">
                 <Words text={PROFILE.first} delay={0.15} />
                 <Words text={PROFILE.last} delay={0.35} className="red" />
