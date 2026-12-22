@@ -14,12 +14,13 @@ export default function Journey() {
   useScrollProgress(sec, (p) => {
     const t = track.current;
     if (!t) return;
-    const max = t.scrollWidth - window.innerWidth;
+    const box = t.parentElement!.getBoundingClientRect(); // bounded sticky frame, not the window
+    const max = t.scrollWidth - box.width;
     t.style.transform = `translate3d(${-p * max}px,0,0)`;
     if (line.current) line.current.style.strokeDashoffset = String(1 - p);
     t.querySelectorAll<HTMLElement>('.jr-panel').forEach((el) => {
       const r = el.getBoundingClientRect();
-      const c = (r.left + r.width / 2) / window.innerWidth - 0.5;
+      const c = (r.left - box.left + r.width / 2) / box.width - 0.5;
       el.style.setProperty('--c', String(Math.max(-1, Math.min(1, c * 2))));
     });
   });
