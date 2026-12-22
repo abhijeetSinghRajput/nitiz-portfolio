@@ -7,3 +7,4 @@ out
 # low-res source frames (the site uses the -hd folders)
 public/frames/hero/
 public/frames/about/
+.vercel
