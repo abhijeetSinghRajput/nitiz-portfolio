@@ -375,3 +375,5 @@ html:not(.has-cursor) .cur-dot, html:not(.has-cursor) .cur-ring { display: none;
 .ars-top li .tool-logo { width: 20px; height: 20px; margin-right: -4px; }
 .ars-panel li.has-logo::before { display: none; }
 .ars-panel li .tool-logo { width: 22px; height: 22px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

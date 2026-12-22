@@ -54,10 +54,10 @@ export default function Billboard({ ready }: { ready: boolean }) {
         <AnimatePresence>
           {ready && intro && (
             <motion.div className="hero-intro" key="intro" exit={{ opacity: 0, x: -40, filter: 'blur(6px)', transition: { duration: 0.45 } }}>
-              <h1 className="hi-title">
+              <div className="hi-title" aria-hidden>
                 <Words text={PROFILE.title} delay={0.3} className="t1" />
                 <Words text={PROFILE.subtitle} delay={0.65} className="t2" />
-              </h1>
+              </div>
               <motion.div className="hi-role" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.9, ease: EASE }}>
                 <p className="hi-role-name">{PROFILE.role}</p>
                 <ul className="hi-tools" aria-label="Tools">
