@@ -65,51 +65,6 @@ export const SKILL_GENRES = [
   { name: 'Marketing', items: ['Social Media', 'Marketing Design', 'Printing'] },
 ];
 
-export const EPISODES = [
-  {
-    id: 'policyguard',
-    ep: 1,
-    name: 'PolicyGuard AI',
-    tagline: 'The fine print never stood a chance.',
-    still: '/stills/masked.jpg',
-    tint: '#e50914',
-    rank: 'S-Rank',
-    match: 98,
-    url: 'https://github.com/lohithadamisetti123/PolicyGuard-AI',
-    desc: 'An AI-powered platform that analyzes privacy policies and legal contracts across web, desktop and mobile apps, with risk detection, privacy alerts and AI-generated risk scores.',
-    genres: ['AI', 'Legal-tech', 'Cross-platform'],
-    tech: ['React.js', 'React Native', 'Electron.js', 'Node.js', 'Express.js', 'MongoDB Atlas', 'OpenAI API', 'Prompt Engineering', 'NLP', 'Tailwind CSS', 'JWT', 'Docker', 'REST APIs'],
-  },
-  {
-    id: 'heatmap',
-    ep: 2,
-    name: 'Software Release Risk Heatmap',
-    tagline: 'It saw the outage before you did.',
-    still: '/stills/face.jpg',
-    tint: '#2f6fed',
-    rank: 'S-Rank',
-    match: 96,
-    url: 'https://github.com/lohithadamisetti123/Software-Release-Risk-Heatmap',
-    desc: 'A full-stack ML platform that uses Random Forest to classify software releases by risk level, with an interactive heatmap dashboard for real-time risk monitoring across teams and modules.',
-    genres: ['Machine Learning', 'Dashboards', 'DevOps'],
-    tech: ['React.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express.js', 'Python', 'FastAPI', 'scikit-learn', 'PostgreSQL', 'JWT', 'REST APIs'],
-  },
-  {
-    id: 'starcloset',
-    ep: 3,
-    name: 'StarCloset – Myntra Bharat AI',
-    tagline: 'Head-to-toe. Occasion-ready. On budget.',
-    still: '/stills/kunai.jpg',
-    tint: '#f5b301',
-    rank: 'S-Rank',
-    match: 97,
-    url: 'https://github.com/lohithadamisetti123/weforshe-starcloset',
-    desc: 'An AI fashion platform that turns preferences, occasions and budgets into personalized head-to-toe outfits, with conversational AI, stylist personas and a scalable recommendation engine.',
-    genres: ['Gen-AI', 'Fashion', 'Recommendations'],
-    tech: ['React.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Go', 'Gin', 'PostgreSQL', 'Redis', 'AI/LLM', 'REST APIs'],
-  },
-];
-
 export const AWARDS = [
   { laurel: 'GLOBAL REACH', title: '20+ Clients', sub: 'Worked with clients globally' },
   { laurel: 'EXPERIENCE', title: '3 Years', sub: 'Graphic Design' },

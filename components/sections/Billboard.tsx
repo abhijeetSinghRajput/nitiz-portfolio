@@ -85,8 +85,8 @@ export default function Billboard({ ready }: { ready: boolean }) {
                   </svg>
                   Play the scene
                 </button>
-                <button className="btn-line" onClick={() => scrollToId('projects')}>
-                  Skip to missions
+                <button className="btn-line" onClick={() => scrollToId('works')}>
+                  View works
                 </button>
               </motion.div>
               <motion.div className="hi-cue" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8 }}>

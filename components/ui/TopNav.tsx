@@ -9,7 +9,7 @@ export const CHAPTERS = [
   { id: 'billboard', label: 'Prologue' },
   { id: 'about', label: 'Origin' },
   { id: 'skills', label: 'Arsenal' },
-  { id: 'projects', label: 'Missions' },
+  { id: 'works', label: 'Works' },
   { id: 'honors', label: 'Honors' },
   { id: 'journey', label: 'Journey' },
   { id: 'contact', label: 'Finale' },

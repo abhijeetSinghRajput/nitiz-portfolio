@@ -2,7 +2,8 @@
 
 import { motion } from 'framer-motion';
 import { useRef } from 'react';
-import { PROFILE, EPISODES } from '@/lib/data';
+import { PROFILE } from '@/lib/data';
+import { WORKS } from '@/lib/works';
 
 function Magnetic({ href, children, primary }: { href: string; children: React.ReactNode; primary?: boolean }) {
   const ref = useRef<HTMLAnchorElement>(null);
@@ -30,7 +31,7 @@ const ROLL = [
   ['Tools', 'Illustrator · Photoshop · CorelDraw · Canva'],
   ['Services', 'Social Media Post · Printing Design · Thumbnail Design · Logo Design'],
   ['Clients', '20+ Globally'],
-  ['Featuring', EPISODES.map((e) => e.name).join(' · ')],
+  ['Featuring', WORKS.slice(0, 6).map((w) => w.title).join(' · ')],
   ['Training Arc', 'Arena Animation'],
   ['Experience', 'SRM Institute of Science and Technology · National Bodyline'],
   ['Filmed at', 'Partapur, Meerut'],

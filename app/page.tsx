@@ -6,7 +6,7 @@ import CharacterStage from '@/components/stage/CharacterStage';
 import Billboard from '@/components/sections/Billboard';
 import About, { Flight } from '@/components/sections/About';
 import Arsenal from '@/components/sections/Arsenal';
-import Missions from '@/components/sections/Missions';
+import Works from '@/components/sections/Works';
 import Honors from '@/components/sections/Honors';
 import Journey from '@/components/sections/Journey';
 import Finale from '@/components/sections/Finale';
@@ -51,7 +51,7 @@ export default function Home() {
         <About />
         <div className="solid-zone">
           <Arsenal />
-          <Missions />
+          <Works />
           <Honors />
           <Journey />
           <Finale />
